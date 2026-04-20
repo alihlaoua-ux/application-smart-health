@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "562223607596",
+    "project_id": "smart-health-assitent-app",
+    "storage_bucket": "smart-health-assitent-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562223607596:android:2e511093939fb709b5c689",
+        "android_client_info": {
+          "package_name": "com.example.smart_health_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSnm6-XwZrB3ZHsV1qlwFpQrlB2EBBF44"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
